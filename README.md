@@ -42,7 +42,7 @@ MySQL Workbench
 ![Q2](catagegory%20revenue%28q2%29.png)
 
 ### Q3: Top 3 Customers
-![Q3](top%203%20coust%20%28q3%29.png)
+![Top 3 Customers](./top%203%20cust%28k_3%29.png)
 
 ### Q4: City-wise Revenue
 ![Q4](city%20wise%20sales%28q.%204%29.png)
